@@ -1,8 +1,18 @@
 ﻿using System;
 
-public class Class1
+internal class DiseñadorFreelance : Empleado
 {
-	public Class1()
-	{
-	}
+    public int HorasTrabajadas { get; set; }
+
+    public DiseñadorFreelance(string nombre, int sueldoBasico, int horasTrabajadas) : base(nombre, sueldoBasico)
+    {
+        this.HorasTrabajadas = horasTrabajadas;
+        
+    }
+
+    public override double CalcularSueldo()
+    {
+        return HorasTrabajadas * sueldoBasico;
+    }
+
 }
