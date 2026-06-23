@@ -1,0 +1,10 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace tp2
+{
+    internal class disenador
+    {
+    }
+}
