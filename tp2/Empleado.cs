@@ -8,7 +8,7 @@ internal abstract class Empleado
 
 	public double sueldoBasico { get; set; }
 
-	public Empleado(string nombre, int sueldoBasico)
+	public Empleado(string nombre, double sueldoBasico)
     {
         this.nombre = nombre;
         this.sueldoBasico = sueldoBasico;

@@ -45,14 +45,17 @@ internal class Program
                     int sueldoBaseDesarrollador = int.Parse(Console.ReadLine());
 
                     DesarrolladorDePlanta desarrolladorDePlanta1 = new DesarrolladorDePlanta(nombreDesarrollador, sueldoBaseDesarrollador, "", 0);
+                    sistema.AgregarEmpleado(desarrolladorDePlanta1);
                     break;
                 case 2:
                     Console.WriteLine("ingrese el nombre del diseñador:");
                     string nombreDiseñador = Console.ReadLine();
                     Console.WriteLine("ingrese el sueldo base del diseñador:");
-                    double sueldoBaseDiseñador = double.Parse(Console.ReadLine());
+                    int sueldoBaseDiseñador = int.Parse(Console.ReadLine());
 
                     DiseñadorFreelance diseñadorFreelance1 = new DiseñadorFreelance(nombreDiseñador, sueldoBaseDiseñador, 0);
+
+                    sistema.AgregarEmpleado(diseñadorFreelance1);
                     break;
                 case 3:
                 break; 
